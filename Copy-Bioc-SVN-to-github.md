@@ -1,11 +1,10 @@
 <pre> 
-  <b><code>
-  cd ~/github
-  git svn clone https://hedgehog.fhcrc.org/bioconductor/trunk/madman/RpacksTesting/Parameters
-  </code></b>
-    <i>Checked out HEAD:
+cd ~/github
+git svn clone https://hedgehog.fhcrc.org/bioconductor/trunk/madman/RpacksTesting/Parameters
+<font color='green'>Checked out HEAD:
       https://hedgehog.fhcrc.org/bioconductor/trunk/madman/RpacksTesting/Parameters r69578</i>
-  cd Parameters
+</font>
+cd Parameters
   git remote add origin https://github.com/pshannon-bioc/Parameters.git
   git pull origin master
   git commit -m "merged empty github Parameters repo with this one"
