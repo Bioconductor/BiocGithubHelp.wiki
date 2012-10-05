@@ -1,4 +1,4 @@
-[WIKI HOME](https://github.com/Bioconductor/githubCribsheet/wiki/cribsheet)
+[ [WIKI HOME](https://github.com/Bioconductor/githubCribsheet/wiki/cribsheet)]
 
 Every Bioconductor/FHCRC project (including this one, the githubCribsheet) exists as a separate repository maintained under [the Bioconductor repo](https://github.com/Bioconductor).
    
