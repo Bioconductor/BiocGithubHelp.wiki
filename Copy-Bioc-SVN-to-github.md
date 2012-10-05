@@ -1,3 +1,5 @@
+A terse guide.  I have a ~/github directory on my personal computer, a Parameters repo on github, and an RpacksTesting/Parameters package directory on hedgehog.
+
 <pre>cd ~/github
 git svn clone https://hedgehog.fhcrc.org/bioconductor/trunk/madman/RpacksTesting/Parameters
 <font color='green'><i>Checked out HEAD:
