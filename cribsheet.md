@@ -5,3 +5,4 @@
 * [Clone a remote repo onto your computer](https://github.com/Bioconductor/githubCribsheet/wiki/Clone-a-remote-repo-onto-your-computer)
 * [Using ssh keys](https://github.com/Bioconductor/githubCribsheet/wiki/using-ssh-keys)
 * [Overview of basic operations](https://github.com/Bioconductor/githubCribsheet/wiki/basic-operations)
+* [Add a user](https://github.com/Bioconductor/githubCribsheet/wiki/Add-User)
