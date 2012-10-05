@@ -3,9 +3,8 @@ In the previous page we cloned a Bioc SVN repoisitory into a git on your persona
 Let's assume that you made some changes to the code, working in your local repo, and then pushed them up to github.  Now it is time to commit all of those changes back to the Bioc SVN.  You do this from your local repo, that is, your working directory on your personal computer.  Just one command is needed:
 
 <pre>
-<code> git svn dcommit</code>
-<font color="green"><i>
-Committing to https://hedgehog.fhcrc.org/bioconductor/trunk/madman/RpacksTesting/Parameters ...
+<code>git svn dcommit</code>
+<font color="green"><i> Committing to https://hedgehog.fhcrc.org/bioconductor/trunk/madman/RpacksTesting/Parameters ...
         A       README.md
 Committed r70233
         A       README.md
