@@ -4,3 +4,4 @@
 * [Setup your computer for git](https://github.com/Bioconductor/githubCribsheet/wiki/Setup-your-computer-for-git)
 * [Clone a remote repo onto your computer](https://github.com/Bioconductor/githubCribsheet/wiki/Clone-a-remote-repo-onto-your-computer)
 * [Using ssh keys](https://github.com/Bioconductor/githubCribsheet/wiki/using-ssh-keys)
+*[Overview of basic operations](asdf)
