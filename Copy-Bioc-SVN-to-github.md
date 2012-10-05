@@ -1,6 +1,8 @@
 <pre> 
-  <code>cd ~/github/</code>
+  <b><code>
+  cd ~/github
   git svn clone https://hedgehog.fhcrc.org/bioconductor/trunk/madman/RpacksTesting/Parameters
+  </code></b>
     <i>Checked out HEAD:
       https://hedgehog.fhcrc.org/bioconductor/trunk/madman/RpacksTesting/Parameters r69578</i>
   cd Parameters
