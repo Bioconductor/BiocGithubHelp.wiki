@@ -1,7 +1,7 @@
 <pre> 
 cd ~/github
 git svn clone https://hedgehog.fhcrc.org/bioconductor/trunk/madman/RpacksTesting/Parameters
-<font color='green'>Checked out HEAD:
+<font color='green'><i>Checked out HEAD:
       https://hedgehog.fhcrc.org/bioconductor/trunk/madman/RpacksTesting/Parameters r69578</i></font>
 cd Parameters
   git remote add origin https://github.com/pshannon-bioc/Parameters.git
