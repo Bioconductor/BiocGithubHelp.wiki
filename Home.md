@@ -1,1 +1,1 @@
-Welcome to the githubCribsheet wiki!
+* How to copy a Bioc snv repo to github
