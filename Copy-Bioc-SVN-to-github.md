@@ -1,5 +1,4 @@
-<pre> 
-cd ~/github
+<pre>cd ~/github
 git svn clone https://hedgehog.fhcrc.org/bioconductor/trunk/madman/RpacksTesting/Parameters
 <font color='green'><i>Checked out HEAD:
       https://hedgehog.fhcrc.org/bioconductor/trunk/madman/RpacksTesting/Parameters r69578</i></font>
