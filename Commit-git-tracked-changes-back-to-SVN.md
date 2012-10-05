@@ -4,7 +4,7 @@ Let's assume that you made some changes to the code, working in your local repo,
 
 <pre>
 <code>git svn dcommit</code>
-<font color="green"><i> Committing to https://hedgehog.fhcrc.org/bioconductor/trunk/madman/RpacksTesting/Parameters ...
+<font color="green"><i>Committing to https://hedgehog.fhcrc.org/bioconductor/trunk/madman/RpacksTesting/Parameters ...
         A       README.md
 Committed r70233
         A       README.md
