@@ -1,1 +1,1 @@
-* How to copy a Bioc snv repo to github
+* How to copy a Bioc svn repo to github
