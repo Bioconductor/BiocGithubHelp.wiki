@@ -6,4 +6,4 @@
 * [Using ssh keys](https://github.com/Bioconductor/githubCribsheet/wiki/using-ssh-keys)
 * [Overview of basic operations](https://github.com/Bioconductor/githubCribsheet/wiki/basic-operations)
 * [Add a user](https://github.com/Bioconductor/githubCribsheet/wiki/Add-User)
-* [Teams: setup & config](https://github.com/Bioconductor/githubCribsheet/wiki/Teams:-setup-and-configuration)
+* [Teams: setup & configuration](https://github.com/Bioconductor/githubCribsheet/wiki/Teams:-setup-and-configuration)
