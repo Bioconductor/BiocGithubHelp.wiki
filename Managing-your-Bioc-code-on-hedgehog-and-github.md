@@ -82,9 +82,9 @@ This effectively commits each diff from the local branch directly to the svn rep
 To push his latest changes to github, Joe first checks out the `master` branch with `git checkout master`. 
 
 ```
-joe@elyacin:~/devjoemisc$ git checkout master 
+joe@elyacin:~/dev/joemisc$ git checkout master 
 Switched to branch 'master'
-ljoe@elyacin:~/dev/joemisc$ git branch 
+joe@elyacin:~/dev/joemisc$ git branch 
   local-hedgehog
 * master
 ```
