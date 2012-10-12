@@ -109,4 +109,4 @@ If you're happy and you know it...
 * [Selective import of SVN branches into a git/git-svn repository](http://ivanz.com/2009/01/15/selective-import-of-svn-branches-into-a-gitgit-svn-repository/) 
 * [How do I tell git-svn about a remote branch created after I fetched the repo?](http://stackoverflow.com/questions/296975/how-do-i-tell-git-svn-about-a-remote-branch-created-after-i-fetched-the-repo)
 * [git-svn(1) Manual Page](http://git-scm.com/docs/git-svn)
-* Section [http://git-scm.com/book/ch8-1.html](8.1 Git and Other Systems - Git and Subversion) from the [Pro Git book](http://git-scm.com/book/).
+* Section [8.1 Git and Other Systems - Git and Subversion](http://git-scm.com/book/ch8-1.html) from the [Pro Git book](http://git-scm.com/book/).
