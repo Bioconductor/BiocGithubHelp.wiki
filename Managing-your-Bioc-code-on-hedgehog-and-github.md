@@ -53,6 +53,16 @@ The final configuration chunks that have been created look like this
 ```
 This configuration file be edited or even created manually from scratch.
 
+Joe has now two local git branches
+
+```
+joe@elyacin:~/dev/joemis$ git branch 
+* local-hedgehog
+  master
+```
+
+`local-hedgehog` tracks the remove svn branch on the `hedgehog` svn server in Seattle. `master` is the local branch that tracks the remote `origin` pointing at your GitHub repo.
+
 ## Usage
 
 # Conclusion
