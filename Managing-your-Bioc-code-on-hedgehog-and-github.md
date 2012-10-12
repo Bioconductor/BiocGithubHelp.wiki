@@ -8,6 +8,8 @@ After long hours of [work](http://www.bioconductor.org/developers/package-guidel
 
 [`git-svn`](http://www.kernel.org/pub/software/scm/git/docs/git-svn.html) is apparently exactly what he is looking for: _Bidirectional operation between a Subversion repository and git_. 
 
+## Configuration
+
 ```
 git config --add svn-remote.joemisc.url https://hedgehog.fhcrc.org/bioconductor/trunk/madman/Rpacks/Biobase
 git config --add svn-remote.joemisc.fetch :refs/remotes/joemisc
@@ -19,8 +21,6 @@ git svn rebase joemisc
 The two first lines ...
 
 To avoid fetching all the svn commits, Joe could also use `git svn fetch joemisc -r70455`, as revision 70455 is the first one that is relevant for his `joemisc` package. 
-
-## Configuration
 
 ## Usage
 
