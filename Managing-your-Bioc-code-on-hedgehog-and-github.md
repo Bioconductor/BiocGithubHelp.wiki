@@ -8,7 +8,7 @@ After long hours of [work](http://www.bioconductor.org/developers/package-guidel
 
 # A solution
 
-[`git-svn`](http://www.kernel.org/pub/software/scm/git/docs/git-svn.html) is apparently exactly what he is looking for: _Bidirectional operation between a Subversion repository and git_. 
+[`git-svn`](http://git-scm.com/docs/git-svn) is apparently exactly what he is looking for: - _Bidirectional operation between a Subversion repository and git_ - groovy!
 
 ## Configuration
 
@@ -65,9 +65,48 @@ joe@elyacin:~/dev/joemis$ git branch
 
 ## Usage
 
+Joe is now ready to implement his latest feature in `joemisc`. He uses `local-hedgehog`, makes a couple of changes to `R/kungfoo.R`, updates his package version in `DESCRIPTION` references the changes in the `NEWS` file. He then adds and commits these changes to the local `local-hedgehog` branch with `git commit -a m"updated high kick function"`. So far, these offline commits only exist locally, in the `local-hedgehog` branch. The svn server in Seattle and the github repositories are not updated. Joe can do as many local commits as he wants before propagating his updates remotely.
+
+### Pushing the remote svn branch
+
+To push his offline to Seattle, Joe just needs to
+
+```
+git svn dcommit command:
+```
+
+This effectively commits each diff from the local branch directly to the svn repository in Seattle, as well as the git commit message.
+
+### Pushing to github
+
+To push his latest changes to github, Joe first checks out the `master` branch with `git checkout master`. 
+
+```
+joe@elyacin:~/devjoemisc$ git checkout master 
+Switched to branch 'master'
+ljoe@elyacin:~/dev/joemisc$ git branch 
+  local-hedgehog
+* master
+```
+
+This branch has not incorporated the changes committed to `local-hedgehog`. It needs first to be merged to update the local tree and the pushed to github:
+
+```
+git merge local-hedgehog
+git push origin master
+```
+
+### Pulling down changes made directly to the svn server
+
+Joe runs `git svn rebase`, to pull down any changes on the server and update the local working tree. This is equivalent to the `svn update` command.
+
 # Conclusion
 
 If you're happy and you know it...
 
-
 # References
+
+* [Selective import of SVN branches into a git/git-svn repository](http://ivanz.com/2009/01/15/selective-import-of-svn-branches-into-a-gitgit-svn-repository/) 
+* [How do I tell git-svn about a remote branch created after I fetched the repo?](http://stackoverflow.com/questions/296975/how-do-i-tell-git-svn-about-a-remote-branch-created-after-i-fetched-the-repo)
+* [git-svn(1) Manual Page](http://git-scm.com/docs/git-svn)
+* Section [http://git-scm.com/book/ch8-1.html](8.1 Git and Other Systems - Git and Subversion) from the [Pro Git book](http://git-scm.com/book/).
