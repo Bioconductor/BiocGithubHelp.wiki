@@ -30,7 +30,26 @@ The two first lines create `hedgehog`, defining the remote svn repository to be 
 
 The third line fetches the svn repo from Seattle. To avoid fetching the 700000+ commits of subversion repository since early 2002, Joe could also use `git svn fetch hedgehog -r70455`, as revision 70455 is the first one that is relevant for his `joemisc` package. 
 
-The fourth line creates and checks out a new local git branch, `local-hedgehog`, that will track `hedgehog` in Seattle. Finally, `rebase` updates the working tree with the latest remote svn changes. This is equivalent as `svn update`.
+The fourth line creates and checks out a new local git branch, `local-hedgehog`, that will track `hedgehog` in Seattle, and adds the following in `.git/config`:
+
+```
+[branch "local-hedgehog"]
+	remote = .
+	merge = refs/remotes/hedgehog
+```
+
+Finally, `rebase` updates the working tree with the latest remote svn changes. This is equivalent as `svn update`.
+
+The final configuration chunks that have been created look like this
+```
+[svn-remote "hedgehog"]
+	url = https://hedgehog.fhcrc.org/bioconductor/trunk/madman/Rpacks/joemisc
+	fetch = :refs/remotes/hedgehog
+[branch "local-hedgehog"]
+	remote = .
+	merge = refs/remotes/hedgehog
+```
+This configuration file be edited or even created manually from scratch.
 
 ## Usage
 
