@@ -67,7 +67,7 @@ joe@elyacin:~/dev/joemis$ git branch
 
 Joe is now ready to implement his latest feature in `joemisc`. He uses `local-hedgehog`, makes a couple of changes to `R/kungfoo.R`, updates his package version in `DESCRIPTION` references the changes in the `NEWS` file. He then adds and commits these changes to the local `local-hedgehog` branch with `git commit -a m"updated high kick function"`. So far, these offline commits only exist locally, in the `local-hedgehog` branch. The svn server in Seattle and the github repositories are not updated. Joe can do as many local commits as he wants before propagating his updates remotely.
 
-### Pushing the remote svn branch
+### Pushing to the remote svn branch
 
 To push his offline to Seattle, Joe just needs to
 
