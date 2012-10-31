@@ -69,10 +69,10 @@ Joe is now ready to implement his latest feature in `joemisc`. He uses `local-he
 
 ### Pushing to the remote svn branch
 
-To push his offline to Seattle, Joe just needs to
+To push his local changes to Seattle, Joe just needs to
 
 ```
-git svn dcommit command:
+git svn dcommit
 ```
 
 This effectively commits each diff from the local branch directly to the svn repository in Seattle, as well as the git commit message.
