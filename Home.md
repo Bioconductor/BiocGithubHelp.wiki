@@ -1,5 +1,3 @@
-# cribsheet
-
 * [Managing your Bioc code on hedgehog and github](https://github.com/Bioconductor/githubCribsheet/wiki/Managing-your-Bioc-code-on-hedgehog-and-github)
 <h5>Frequently Asked Questions</h5>
 * [Create a new Bioconductor repo at github](https://github.com/Bioconductor/githubCribsheet/wiki/Set-up-a-new-Bioconductor-repo-at-github)
