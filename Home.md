@@ -1,3 +1,4 @@
+
 # About 
 
 The main goals of this repository is to promoted the usage of `git` and `github` as a support for Bioconductor package development:
@@ -19,6 +20,8 @@ When it becomes close to Bioc release times, lots of changes get often checked i
 ### 4. Provide help to all of us when we get confused.
 
 If you have any ideas or requests that could streamline the (collaborative) development of Bioconductor packages, do not hesitate to get in touch.
+
+***
 
 # cribsheet
 
