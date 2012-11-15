@@ -14,9 +14,8 @@
 * [Clone a Bioc SVN repository into a git & github repo](https://github.com/Bioconductor/githubCribsheet/wiki/Copy-Bioc-SVN-to-github)
 * [Commit git-tracked changes back to Bioc SVN](https://github.com/Bioconductor/githubCribsheet/wiki/Commit-git-tracked-changes-back-to-SVN)
 
----
 
-# About 
+## About 
 
 The main goals of this repository is to promoted the usage of `git` and `github` as a support for Bioconductor package development:
 
