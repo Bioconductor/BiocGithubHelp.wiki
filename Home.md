@@ -33,4 +33,4 @@ When it becomes close to Bioc release times, lots of changes get often checked i
 
 ### 4. Provide help to all of us when we get confused.
 
-If you have any ideas or requests that could streamline the (collaborative) development of Bioconductor packages, do not hesitate to get in touch.
+If you have any ideas or requests that could streamline the (collaborative) development of Bioconductor packages, do not hesitate to get in touch or file an [issue](https://github.com/Bioconductor/githubCribsheet/issues).
