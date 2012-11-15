@@ -2,7 +2,7 @@ Every Bioconductor/FHCRC project (including this one, the githubCribsheet) exist
    
 ### Create your own project (aka repository, or 'repo'):
 
- * Register as a user:  ![https://github.com/signup/free](https://github.com/signup/free)
+ * Register as a user:  [https://github.com/signup/free](https://github.com/signup/free)
  * Send an email to pshannon AT fhcrc.org so that I can give you permissions to create your repo under Bioconductor.
  * Go to [https://github.com/Bioconductor](https://github.com/Bioconductor).  Sign in.
  * Make sure of two things:  you are logged in as you, and the url is https://github.com/Bioconductor
