@@ -1,5 +1,3 @@
-[ [WIKI HOME](https://github.com/Bioconductor/githubCribsheet/wiki/cribsheet)]
-
 A terse guide.  I have a ~/github directory on my personal computer, a Parameters repo on github, and an RpacksTesting/Parameters package directory on hedgehog.
 
 <pre>cd ~/github

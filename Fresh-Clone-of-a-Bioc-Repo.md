@@ -1,6 +1,6 @@
-cd toSomeDirectoryOfYourChoice
+cd `toSomeDirectoryOfYourChoice`
 
-git clone git://github.com/Bioconductor/githubCribsheet.git 
+`git clone git://github.com/Bioconductor/BiocGithubHelp.git`
 
 with these results
 * a local repo is created

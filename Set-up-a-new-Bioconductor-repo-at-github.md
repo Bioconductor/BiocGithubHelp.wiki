@@ -1,4 +1,4 @@
-Every Bioconductor/FHCRC project (including this one, the githubCribsheet) exists as a separate repository maintained under [the Bioconductor repo](https://github.com/Bioconductor).
+Every Bioconductor/FHCRC project (including this one, the BiocGithubHelp) exists as a separate repository maintained under [the Bioconductor repo](https://github.com/Bioconductor).
    
 ### Create your own project (aka repository, or 'repo'):
 
