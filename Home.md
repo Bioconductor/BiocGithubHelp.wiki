@@ -1,6 +1,9 @@
-* [Managing your Bioc code on hedgehog and github](https://github.com/Bioconductor/BiocGithubHelp/wiki/Managing-your-Bioc-code-on-hedgehog-and-github)
+## Help pages
 
-### Frequently Asked Questions
+* [Managing your Bioc code on hedgehog and github](https://github.com/Bioconductor/BiocGithubHelp/wiki/Managing-your-Bioc-code-on-hedgehog-and-github)
+* [Preserve the original `git` committer in a `dcommit`](https://github.com/Bioconductor/BiocGithubHelp/wiki/Preserve-git-committer-in-dcommit)
+
+## Frequently Asked Questions
 
 * [Create a new Bioconductor repo at github](https://github.com/Bioconductor/BiocGithubHelp/wiki/Set-up-a-new-Bioconductor-repo-at-github)
 * [Watch a repo](https://github.com/Bioconductor/BiocGithubHelp/wiki/watch-a-repo)
