@@ -75,7 +75,7 @@ To push his local changes to Seattle, Joe just needs to
 git svn dcommit
 ```
 
-This effectively commits each diff from the local branch directly to the svn repository in Seattle, as well as the git commit message.
+This effectively commits each diff from the local branch directly to the svn repository in Seattle, as well as the git commit message. See this [page](https://github.com/Bioconductor/BiocGithubHelp/wiki/Preserve-git-committer-in-dcommit) to preserve the original committer's name in the svn commit message.
 
 ### Pushing to github
 
