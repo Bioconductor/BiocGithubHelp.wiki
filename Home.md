@@ -1,5 +1,7 @@
 * [Managing your Bioc code on hedgehog and github](https://github.com/Bioconductor/BiocGithubHelp/wiki/Managing-your-Bioc-code-on-hedgehog-and-github)
-<h5>Frequently Asked Questions</h5>
+
+### Frequently Asked Questions
+
 * [Create a new Bioconductor repo at github](https://github.com/Bioconductor/BiocGithubHelp/wiki/Set-up-a-new-Bioconductor-repo-at-github)
 * [Watch a repo](https://github.com/Bioconductor/BiocGithubHelp/wiki/watch-a-repo)
 * [Delete a repo](https://github.com/Bioconductor/BiocGithubHelp/wiki/delete-a-repo)
@@ -11,7 +13,6 @@
 * [Teams: setup & configuration](https://github.com/Bioconductor/BiocGithubHelp/wiki/Teams:-setup-and-configuration)
 * [Clone a Bioc SVN repository into a git & github repo](https://github.com/Bioconductor/BiocGithubHelp/wiki/Copy-Bioc-SVN-to-github)
 * [Commit git-tracked changes back to Bioc SVN](https://github.com/Bioconductor/BiocGithubHelp/wiki/Commit-git-tracked-changes-back-to-SVN)
-
 
 ## About 
 
