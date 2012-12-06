@@ -100,6 +100,28 @@ git push origin master
 
 Joe runs `git svn rebase`, to pull down any changes on the server and update the local working tree. This is equivalent to the `svn update` command.
 
+# Example configuration files
+
+```
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[remote "origin"]
+	fetch = +refs/heads/*:refs/remotes/origin/*
+	url = git@github.com:Bioconductor/BiocParallel.git
+[branch "master"]
+	remote = origin
+	merge = refs/heads/master
+[svn-remote "hedgehog"]
+	url = https://hedgehog.fhcrc.org/bioconductor/trunk/madman/Rpacks/BiocParallel
+	fetch = :refs/remotes/hedgehog
+[branch "local-hedgehog"]
+	remote = .
+	merge = refs/remotes/hedgehog
+```
+
 # Conclusion
 
 If you're happy and you know it...
