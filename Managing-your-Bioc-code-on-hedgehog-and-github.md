@@ -102,6 +102,8 @@ Joe runs `git svn rebase`, to pull down any changes on the server and update the
 
 # Example configuration files
 
+For the `BiocParallel` ((github)[https://github.com/Bioconductor/BiocParallel]/(svn)[https://hedgehog.fhcrc.org/bioconductor/trunk/madman/Rpacks/BiocParallel/]) package
+
 ```
 [core]
 	repositoryformatversion = 0
