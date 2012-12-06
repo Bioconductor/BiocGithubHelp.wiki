@@ -12,7 +12,7 @@ After long hours of [work](http://www.bioconductor.org/developers/package-guidel
 
 ## Configuration
 
-To prepare the remove svn tracking and create a local tracking branch, Joe runs the following set of git commands:
+To prepare a directory containing an existing git repository for remote svn tracking and to create a local tracking branch, Joe runs the following set of git commands:
 
 ```
 git config --add svn-remote.hedgehog.url https://hedgehog.fhcrc.org/bioconductor/trunk/madman/Rpacks/joemisc
@@ -61,7 +61,7 @@ joe@elyacin:~/dev/joemis$ git branch
   master
 ```
 
-`local-hedgehog` tracks the remove svn branch on the `hedgehog` svn server in Seattle. `master` is the local branch that tracks the remote `origin` pointing at your GitHub repo.
+`local-hedgehog` tracks the remote svn branch on the `hedgehog` svn server in Seattle. `master` is the local branch that tracks the remote `origin` pointing at your GitHub repo.
 
 ## Usage
 
