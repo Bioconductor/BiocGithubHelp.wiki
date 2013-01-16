@@ -51,7 +51,7 @@ The final configuration chunks that have been created look like this
 	remote = .
 	merge = refs/remotes/hedgehog
 ```
-This configuration file be edited or even created manually from scratch.
+This configuration file can be edited or even created manually from scratch.
 
 Joe has now two local git branches
 
