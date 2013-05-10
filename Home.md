@@ -38,3 +38,6 @@ When it becomes close to Bioc release times, lots of changes get often checked i
 ### 4. Provide help to all of us when we get confused.
 
 If you have any ideas or requests that could streamline the (collaborative) development of Bioconductor packages, do not hesitate to get in touch via the [Bioc-devel mailing list](http://www.bioconductor.org/help/mailing-list/) or file an [issue](https://github.com/Bioconductor/BiocGithubHelp/issues).
+
+## Other tutorials
+* [Karl Broman](http://kbroman.github.io/)'s [minimal tutorial on `git` and `github`](http://kbroman.github.io/github_tutorial/).
