@@ -4,7 +4,7 @@ This page describes how Joe User manages his Bioconductor package `joemisc` on t
 
 Concious of the importance of source code tracking, he created his github repo early in the `joemisc` development, as described [here](https://help.github.com/articles/create-a-repo). The github remote repository is `git@github.com:joer/joemisc.git`.
 
-After long hours of [work](http://www.bioconductor.org/developers/package-guidelines/), refining his `S4` classes and his package vignette, he successfully [submits](http://www.bioconductor.org/developers/package-submission/) `joemisc` to Bioconductor. His package now also has a home on the Bioc svn server: `https://hedgehog.fhcrc.org/bioconductor/trunk/madman/Rpacks/Biobase`. He could delete the github repository and work exclusively with svn, but he likes github - the interface is clean, he likes the issue tracker, has a wiki describing some aspects of the package and does not want to abandon the git log and all the carefully written commit messages. 
+After long hours of [work](http://www.bioconductor.org/developers/package-guidelines/), refining his `S4` classes and his package vignette, he successfully [submits](http://www.bioconductor.org/developers/package-submission/) `joemisc` to Bioconductor. His package now also has a home on the Bioc svn server: `https://hedgehog.fhcrc.org/bioconductor/trunk/madman/Rpacks/joemisc`. He could delete the github repository and work exclusively with svn, but he likes github - the interface is clean, he likes the issue tracker, has a wiki describing some aspects of the package and does not want to abandon the git log and all the carefully written commit messages. 
 
 # A solution
 
