@@ -30,7 +30,7 @@ The two first lines create `hedgehog`, defining the remote svn repository to be 
 	fetch = :refs/remotes/hedgehog
 ```
 
-The third line fetches the svn repo from Seattle. To avoid fetching the 700000+ commits of subversion repository since early 2002, Joe could also use `git svn fetch hedgehog -r 70455:HEAD`, as revision 70455 is the first one that is relevant for his `joemisc` package. 
+The third line fetches the svn repo from Seattle. To avoid fetching the 70000+ commits of subversion repository since early 2002, Joe could also use `git svn fetch hedgehog -r 70455:HEAD`, as revision 70455 is the first one that is relevant for his `joemisc` package. 
 
 The fourth line creates and checks out a new local git branch, `local-hedgehog`, that will track `hedgehog` in Seattle, and adds the following in `.git/config`:
 
