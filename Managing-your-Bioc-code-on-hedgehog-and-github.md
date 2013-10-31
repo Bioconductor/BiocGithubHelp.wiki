@@ -6,6 +6,8 @@ Concious of the importance of source code tracking, he created his github repo e
 
 After long hours of [work](http://www.bioconductor.org/developers/package-guidelines/), refining his `S4` classes and his package vignette, he successfully [submits](http://www.bioconductor.org/developers/package-submission/) `joemisc` to Bioconductor. His package now also has a home on the Bioc svn server: `https://hedgehog.fhcrc.org/bioconductor/trunk/madman/Rpacks/joemisc`. He could delete the github repository and work exclusively with svn, but he likes github - the interface is clean, he likes the issue tracker, has a wiki describing some aspects of the package and does not want to abandon the git log and all the carefully written commit messages. 
 
+**NB:** It seems that fetching a remote svn branch does not work anymore in git > 1.8.3. Let us know if you have additional details.
+
 # A solution
 
 [`git-svn`](http://git-scm.com/docs/git-svn) is apparently exactly what he is looking for: - _Bidirectional operation between a Subversion repository and git_ - groovy!
