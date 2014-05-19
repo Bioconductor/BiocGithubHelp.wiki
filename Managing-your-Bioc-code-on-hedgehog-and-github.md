@@ -20,7 +20,7 @@ To prepare a directory containing an existing git repository for remote svn trac
 git config --add svn-remote.hedgehog.url https://hedgehog.fhcrc.org/bioconductor/trunk/madman/Rpacks/joemisc
 git config --add svn-remote.hedgehog.fetch :refs/remotes/hedgehog
 git svn fetch hedgehog 
-git checkout -b local-hedgehog -t hedgehog
+git checkout -b remotes/hedgehog
 git svn rebase hedgehog
 ```
 
