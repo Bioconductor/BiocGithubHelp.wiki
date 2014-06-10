@@ -130,6 +130,14 @@ For the `BiocParallel` ([github](https://github.com/Bioconductor/BiocParallel)/[
 
 If you're happy and you know it...
 
+# When `git` and `svn` get out of sync
+
+The dreadful message indicating that this got out of sync is `Unable to determine upstream SVN information from working tree history`. This can happen, for example if one does not `git svn rebase` but changes were commit to `hedgehog` independently. Inspect you git log with `git log --graph --decorate --pretty=oneline --abbrev-commit --all` to identify such cases. 
+
+Useful references to sort such cases out are 
+- http://stackoverflow.com/questions/9805980/unable-to-determine-upstream-svn-information-from-working-tree-history
+- http://eikke.com/importing-a-git-tree-into-a-subversion-repository/
+
 # References
 
 * [Selective import of SVN branches into a git/git-svn repository](http://ivanz.com/2009/01/15/selective-import-of-svn-branches-into-a-gitgit-svn-repository/) 
