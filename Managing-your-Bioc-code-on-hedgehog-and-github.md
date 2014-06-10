@@ -126,10 +126,6 @@ For the `BiocParallel` ([github](https://github.com/Bioconductor/BiocParallel)/[
 	merge = refs/remotes/hedgehog
 ```
 
-# Conclusion
-
-If you're happy and you know it...
-
 # Troubleshooting
 
 The dreadful message indicating that `git` and `svn`got out of sync is `Unable to determine upstream SVN information from working tree history`. This can happen, for example if one does not `git svn rebase` but changes were commit to `hedgehog` independently. Inspect you git log with `git log --graph --decorate --pretty=oneline --abbrev-commit --all` to identify such cases. 
