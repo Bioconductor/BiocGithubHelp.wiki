@@ -80,7 +80,7 @@ When it's time to push the new code to the Bioconductor server, he checks out `r
 git checkout remotes/hedgehog
 ```
 
-Rebases the remote `svn` repository, in case any changes were committed (this is important to avoid the dreaded `Unable to determine upstream SVN information from working tree history` message - see below).
+He rebases the remote `svn` repository, in case any changes were committed (this is important to avoid the dreaded `Unable to determine upstream SVN information from working tree history` message - see below).
 
 ```
 git svn rebase
