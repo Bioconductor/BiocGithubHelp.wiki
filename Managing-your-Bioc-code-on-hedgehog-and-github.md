@@ -17,7 +17,6 @@ After long hours of [work](http://www.bioconductor.org/developers/package-guidel
 To prepare a directory containing an existing git repository for remote svn tracking and to create a local tracking branch, Joe runs the following set of git commands:
 
 ```
-git checkout -b local-hedgehog
 git config --add svn-remote.hedgehog.url https://hedgehog.fhcrc.org/bioconductor/trunk/madman/Rpacks/joemisc
 git config --add svn-remote.hedgehog.fetch :refs/remotes/hedgehog
 git svn fetch hedgehog 
@@ -35,7 +34,9 @@ The two first lines create `hedgehog`, defining the remote svn repository to be 
 
 The third line fetches the svn repo from Seattle. To avoid fetching the 70000+ commits of subversion repository since early 2002, Joe could also use `git svn fetch hedgehog -r 70455:HEAD`, as revision 70455 is the first one that is relevant for his `joemisc` package. 
 
-The fourth line creates and checks out a new local git branch, `local-hedgehog`, that will track `hedgehog` in Seattle, and adds the following in `.git/config`:
+The `git checkout -b remotes/hedgehog` command creates the `remotes/hedgehog` branch and checks it out (switches to that branch).
+
+The last line creates and checks out a new local git branch, `local-hedgehog`, that will track `hedgehog` in Seattle, and adds the following in `.git/config`:
 
 ```
 [branch "local-hedgehog"]
@@ -43,65 +44,63 @@ The fourth line creates and checks out a new local git branch, `local-hedgehog`,
 	merge = refs/remotes/hedgehog
 ```
 
-Finally, `rebase` updates the working tree with the latest remote svn changes. This is equivalent as `svn update`.
-
-The final configuration chunks that have been created look like this
-```
-[svn-remote "hedgehog"]
-	url = https://hedgehog.fhcrc.org/bioconductor/trunk/madman/Rpacks/joemisc
-	fetch = :refs/remotes/hedgehog
-[branch "local-hedgehog"]
-	remote = .
-	merge = refs/remotes/hedgehog
-```
-This configuration file can be edited or even created manually from scratch.
+Finally, `rebase` updates the working tree with the latest remote svn changes. This is equivalent as `svn update`. The configuration file can be edited or even created manually from scratch.
 
 Joe has now two local git branches
 
 ```
 joe@elyacin:~/dev/joemis$ git branch 
-* local-hedgehog
   master
+* remotes/hedgehog
 ```
 
-`local-hedgehog` tracks the remote svn branch on the `hedgehog` svn server in Seattle. `master` is the local branch that tracks the remote `origin` pointing at your GitHub repo.
+`remotes/hedgehog` tracks the remote svn branch on the `hedgehog` svn server in Seattle. `master` is the local branch that tracks the remote `origin` pointing at your GitHub repo.
 
-## Usage
+## Using with github
 
-Joe is now ready to implement his latest feature in `joemisc`. He uses `local-hedgehog`, makes a couple of changes to `R/kungfoo.R`, updates his package version in `DESCRIPTION` references the changes in the `NEWS` file. He then adds and commits these changes to the local `local-hedgehog` branch with `git commit -am "updated high kick function"`. So far, these offline commits only exist locally, in the `local-hedgehog` branch. The svn server in Seattle and the github repositories are not updated. Joe can do as many local commits as he wants before propagating his updates remotely.
+Joe is now ready to implement his latest feature in `joemisc`. 
 
-### Pushing to the remote svn branch
+```
+git checkout master
+```
 
-To push his local changes to Seattle, Joe just needs to
+He uses `master` for his everyday development: he makes a couple of changes to `R/kungfoo.R`, updates his package version in `DESCRIPTION` references the changes in the `NEWS` file. He then adds and commits these changes to the local `master` branch with `git commit -am "updated high kick function"`. So far, these offline commits only exist locally, in the `master` branch and pushed them to github, the remote (`origin`) `master` branch with
+
+```
+git push origin master
+## or only
+git push
+```
+
+## Using `git-svn`
+
+When it's time to push the new code to the Bioconductor server, he checks out `remotes/hedgehog`
+
+```
+git checkout remotes/hedgehog
+```
+
+Rebases the remote `svn` repository, in case any changes were committed (this is important to avoid the dreaded `Unable to determine upstream SVN information from working tree history` message - see below).
+
+```
+git svn rebase
+```
+
+To merge the `master` (that contains the latest code) and `remotes/hedgehog`
+
+```
+git merge master
+```
+
+And, eventually, to commit these latest updates to the remove svn server
 
 ```
 git svn dcommit
 ```
 
-This effectively commits each diff from the local branch directly to the svn repository in Seattle, as well as the git commit message. See this [page](https://github.com/Bioconductor/BiocGithubHelp/wiki/Preserve-git-committer-in-dcommit) to preserve the original committer's name in the svn commit message.
+This effectively commits each local commit from the local branch directly to the svn repository in Seattle, as well as the git commit message. See this [page](https://github.com/Bioconductor/BiocGithubHelp/wiki/Preserve-git-committer-in-dcommit) to preserve the original committer's name in the svn commit message.
 
-### Pushing to github
-
-To push his latest changes to github, Joe first checks out the `master` branch with `git checkout master`. 
-
-```
-joe@elyacin:~/dev/joemisc$ git checkout master 
-Switched to branch 'master'
-joe@elyacin:~/dev/joemisc$ git branch 
-  local-hedgehog
-* master
-```
-
-This branch has not incorporated the changes committed to `local-hedgehog`. It needs first to be merged to update the local tree and the pushed to github:
-
-```
-git merge local-hedgehog
-git push origin master
-```
-
-### Pulling down changes made directly to the svn server
-
-Joe runs `git svn rebase`, to pull down any changes on the server and update the local working tree. This is equivalent to the `svn update` command.
+The svn server in Seattle and the github repositories are now synced.
 
 # Example configuration files
 
