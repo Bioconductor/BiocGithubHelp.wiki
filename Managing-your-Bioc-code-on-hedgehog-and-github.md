@@ -96,8 +96,6 @@ The svn server in Seattle and the github repositories are now synced.
 
 # Example configuration files
 
-For the `BiocParallel` ([github](https://github.com/Bioconductor/BiocParallel)/[svn](https://hedgehog.fhcrc.org/bioconductor/trunk/madman/Rpacks/BiocParallel/)) package
-
 ```
 [core]
 	repositoryformatversion = 0
