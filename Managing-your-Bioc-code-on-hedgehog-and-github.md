@@ -17,6 +17,7 @@ After long hours of [work](http://www.bioconductor.org/developers/package-guidel
 To prepare a directory containing an existing git repository for remote svn tracking and to create a local tracking branch, Joe runs the following set of git commands:
 
 ```
+git checkout -b local-hedgehog
 git config --add svn-remote.hedgehog.url https://hedgehog.fhcrc.org/bioconductor/trunk/madman/Rpacks/joemisc
 git config --add svn-remote.hedgehog.fetch :refs/remotes/hedgehog
 git svn fetch hedgehog 
