@@ -36,15 +36,7 @@ The third line fetches the svn repo from Seattle. To avoid fetching the 70000+ c
 
 The `git checkout -b remotes/hedgehog` command creates the `remotes/hedgehog` branch and checks it out (switches to that branch).
 
-The last line creates and checks out a new local git branch, `local-hedgehog`, that will track `hedgehog` in Seattle, and adds the following in `.git/config`:
-
-```
-[branch "local-hedgehog"]
-	remote = .
-	merge = refs/remotes/hedgehog
-```
-
-Finally, `rebase` updates the working tree with the latest remote svn changes. This is equivalent as `svn update`. The configuration file can be edited or even created manually from scratch.
+Finally, `rebase` updates the working branch `remotes/hedgehog` with the latest remote svn changes. This is equivalent as `svn update`. The configuration file can be edited or even created manually from scratch.
 
 Joe has now two local git branches
 
@@ -113,17 +105,14 @@ For the `BiocParallel` ([github](https://github.com/Bioconductor/BiocParallel)/[
 	bare = false
 	logallrefupdates = true
 [remote "origin"]
+	url = git@github.com:joer/joemisc.git
 	fetch = +refs/heads/*:refs/remotes/origin/*
-	url = git@github.com:Bioconductor/BiocParallel.git
 [branch "master"]
 	remote = origin
 	merge = refs/heads/master
 [svn-remote "hedgehog"]
-	url = https://hedgehog.fhcrc.org/bioconductor/trunk/madman/Rpacks/BiocParallel
+	url = https://hedgehog.fhcrc.org/bioconductor/trunk/madman/Rpacks/joemisc
 	fetch = :refs/remotes/hedgehog
-[branch "local-hedgehog"]
-	remote = .
-	merge = refs/remotes/hedgehog
 ```
 
 # Troubleshooting
