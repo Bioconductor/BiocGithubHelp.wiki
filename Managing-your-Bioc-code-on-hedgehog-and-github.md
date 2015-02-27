@@ -139,7 +139,7 @@ ffb1b97b0f00a46ad3593fe4bd150d240a186616 adding ProtGenerics to Manifest
 ```
 Now we want to graft the latest commit `ffb1b971` on, for example `9116531`, the current head.
 ```
-git log --pretty=oneline master | head -n1
+$ git log --pretty=oneline master | head -n1
 9116531544c5d551a92089b7f511018d48232b58 remove extra blank lines
 ```
 (it could be another one, up to the first commit)
