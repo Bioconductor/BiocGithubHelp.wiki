@@ -36,7 +36,7 @@ The third line fetches the svn repo from Seattle. To avoid fetching the 70000+ c
 
 The `git checkout -b remotes/hedgehog` command creates the `remotes/hedgehog` branch and checks it out (switches to that branch).
 
-Finally, `rebase` updates the working branch `remotes/hedgehog` with the latest remote svn changes. This is equivalent as `svn update`. The configuration file can be edited or even created manually from scratch.
+Finally, `rebase` updates the working branch `remotes/hedgehog` with the latest remote svn changes. This is equivalent as `svn update`. (If you get `Unable to determine upstream SVN information from working tree history`, see the trouble shooting section below.)
 
 Joe has now two local git branches
 
@@ -120,6 +120,37 @@ The dreadful message indicating that `git` and `svn`got out of sync is `Unable t
 Useful references to sort such cases out are 
 - http://stackoverflow.com/questions/9805980/unable-to-determine-upstream-svn-information-from-working-tree-history
 - http://eikke.com/importing-a-git-tree-into-a-subversion-repository/
+
+If, when setting up `git-svn` for the first time, you get this issue, try the following. First look at the log with `git log --graph --decorate --pretty=oneline --abbrev-commit --all`. In my case, I get
+
+```
+* ffb1b97 (hedgehog) adding ProtGenerics to Manifest
+* 9116531 (HEAD, origin/master, origin/HEAD, remotes/hedgehog, master) remove extra blank lines
+* 7440967 update version
+* 2da6931 update namespace
+* fabaf4f first commit
+```
+
+Commit `ffb1b97` is *loose*; we need to graft it to the `git` commit history.
+
+``` 
+$ git log --pretty=oneline master | tail -n1                                                                  
+ffb1b97b0f00a46ad3593fe4bd150d240a186616 adding ProtGenerics to Manifest
+```
+Now we want to graft the latest commit `ffb1b971` on, for example `9116531`, the current head.
+```
+git log --pretty=oneline master | head -n1
+9116531544c5d551a92089b7f511018d48232b58 remove extra blank lines
+```
+(it could be another one, up to the first commit)
+```
+echo "9116531544c5d551a92089b7f511018d48232b58 ffb1b97b0f00a46ad3593fe4bd150d240a186616" >> .git/info/grafts
+```
+and now
+```
+$ git svn rebase
+Current branch remotes/hedgehog is up to date.
+```
 
 # References
 
