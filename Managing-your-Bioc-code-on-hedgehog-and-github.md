@@ -152,10 +152,14 @@ $ git svn rebase
 Current branch remotes/hedgehog is up to date.
 ```
 
-# References and resources
+# References 
 
 * [Selective import of SVN branches into a git/git-svn repository](http://ivanz.com/2009/01/15/selective-import-of-svn-branches-into-a-gitgit-svn-repository/) 
 * [How do I tell git-svn about a remote branch created after I fetched the repo?](http://stackoverflow.com/questions/296975/how-do-i-tell-git-svn-about-a-remote-branch-created-after-i-fetched-the-repo)
 * [git-svn(1) Manual Page](http://git-scm.com/docs/git-svn)
 * Section [8.1 Git and Other Systems - Git and Subversion](http://git-scm.com/book/ch8-1.html) from the [Pro Git book](http://git-scm.com/book/).
+
+# Resources
+
 * [Most common git screwups/questions and solutions](http://41j.com/blog/2015/02/common-git-screwupsquestions-solutions/)
+* [Flight rules for git](https://github.com/k88hudson/git-flight-rules)
