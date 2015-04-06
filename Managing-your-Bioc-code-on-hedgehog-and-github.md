@@ -1,6 +1,6 @@
 # Introduction
 
-This page describes how Joe User manages his Bioconductor package `joemisc` on two different repositories, and keeps the source and commit messages in sync. He shares the same username `joer` on Bioconductor `hedgehog` svn server and on github. 
+This page describes how Joe User manages his Bioconductor package `joemisc` on two different repositories, and keeps the source and commit messages in sync. He shares the same username `joer` on Bioconductor `hedgehog` svn server and on github (which is not a requirement, by the way). 
 
 Concious of the importance of source code tracking, he created his github repo early in the `joemisc` development, as described [here](https://help.github.com/articles/create-a-repo). The github remote repository is `git@github.com:joer/joemisc.git`.
 
