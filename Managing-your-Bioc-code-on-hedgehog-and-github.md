@@ -134,7 +134,7 @@ If, when setting up `git-svn` for the first time, you get this issue, try the fo
 Commit `ffb1b97` is *loose*; we need to graft it to the `git` commit history.
 
 ``` 
-$ git log --pretty=oneline master | tail -n1                                                                  
+$ git log --pretty=oneline hedgehog | tail -n1                                                                  
 ffb1b97b0f00a46ad3593fe4bd150d240a186616 adding ProtGenerics to Manifest
 ```
 Now we want to graft the latest commit `ffb1b971` on, for example `9116531`, the current head.
