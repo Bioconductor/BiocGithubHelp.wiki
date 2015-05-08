@@ -113,7 +113,13 @@ The svn server in Seattle and the github repositories are now synced.
 	fetch = :refs/remotes/hedgehog
 ```
 
+# Known issues
+
+`svn` requires a commit message of at least 10 characters. This is however not a requirement in `git`. If there is such a short `git` commit message, it might lead to an error in `git svn dcommit`. If the commits, and in particular the offending commit, have already been pushed to GitHub, updating the commit message on GitHub is not advised, as it would change the public history of the repository. I am currently not aware a a good way to fix this; if you have a way, please update this section accordingly or get in [touch](https://github.com/lgatto/).
+
 # Troubleshooting
+
+## Unable to determine upstream SVN information
 
 The dreadful message indicating that `git` and `svn`got out of sync is `Unable to determine upstream SVN information from working tree history`. This can happen, for example if one does not `git svn rebase` but changes were commit to `hedgehog` independently. Inspect you git log with `git log --graph --decorate --pretty=oneline --abbrev-commit --all` to identify such cases. 
 
@@ -151,6 +157,10 @@ and now
 $ git svn rebase
 Current branch remotes/hedgehog is up to date.
 ```
+
+## If everything else fails
+
+It is also possible to temporarily use Dan's [git-svn bridge](http://bioconductor.org/developers/how-to/git-svn/) to _resolve_ any desperate `git-svn` issues. But note that when creating the bridge, the two code bases will not be merged, but one is overwritten by the other (that's the `git wins` or `svn wins` option). It is thus important to make sure that one of the svn for GitHub repositories include all the changes before proceeding with this option.
 
 # References 
 
