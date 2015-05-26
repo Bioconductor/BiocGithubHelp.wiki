@@ -84,7 +84,7 @@ To merge the `master` (that contains the latest code) and `remotes/hedgehog`
 git merge master
 ```
 
-And, eventually, to commit these latest updates to the remove svn server
+And, eventually, to commit these latest updates to the remote svn server
 
 ```
 git svn dcommit
