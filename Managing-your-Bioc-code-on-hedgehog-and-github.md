@@ -162,6 +162,39 @@ Current branch remotes/hedgehog is up to date.
 
 It is also possible to temporarily use Dan's [git-svn bridge](http://bioconductor.org/developers/how-to/git-svn/) to _resolve_ any desperate `git-svn` issues. But note that when creating the bridge, the two code bases will not be merged, but one is overwritten by the other (that's the `git wins` or `svn wins` option). It is thus important to make sure that one of the svn for GitHub repositories include all the changes before proceeding with this option.
 
+
+# Appendix I: A Simpler Way
+
+Sometimes you don't need all the steps above. Here is a simpler way provided by Jim Hester:
+
+If you don't already have a github repository, create one and push it to GitHub. It can be empty.
+Then clone it:
+
+    git clone https://github.com/myusername/mypackagename.git
+
+Go to the working copy:
+
+    cd mypackagename
+
+Set up the svn side of the repos:
+
+    git svn init https://hedgehog.fhcrc.org/bioconductor/trunk/madman/Rpacks/mypackagename
+    git update-ref refs/remotes/git-svn refs/remotes/origin/master
+    git svn rebase
+
+
+Whenever you need the latest from svn, just be in the master branch and do
+
+    git svn rebase
+
+This will change the contents of your master branch, you will need to 
+add/commit/push the changes in order to keep the git side in sync.
+
+When you need to commit to svn, just be in the master branch and do:
+
+    git svn dcommit --add-author-from
+
+
 # References 
 
 * [Selective import of SVN branches into a git/git-svn repository](http://ivanz.com/2009/01/15/selective-import-of-svn-branches-into-a-gitgit-svn-repository/) 
