@@ -206,3 +206,4 @@ When you need to commit to svn, just be in the master branch and do:
 
 * [Most common git screwups/questions and solutions](http://41j.com/blog/2015/02/common-git-screwupsquestions-solutions/)
 * [Flight rules for git](https://github.com/k88hudson/git-flight-rules)
+* [Using Git with Bioconductor SVN repositories](http://bioconductor.org/developers/how-to)/git-mirrors/
